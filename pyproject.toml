@@ -1,0 +1,21 @@
+[project]
+name = "permits-connector"
+version = "0.1.0"
+description = "Lets Claude look up building permits in Washington DC, New York City and Chicago from official open data."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["mcp>=1.2,<2"]
+
+[project.scripts]
+permits-connector = "permits_connector.server:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["permits_connector", "permits_connector.sources"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

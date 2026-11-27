@@ -1,0 +1,57 @@
+{
+  "search_permits (made-up Chicago record)": {
+    "city": "chicago",
+    "source": "Chicago Building Permits (data.cityofchicago.org/ydr8-5enu)",
+    "count_returned": 2,
+    "limit": 2,
+    "note": "Names are masked. Days to issue is measured application start to issue.",
+    "permits": [
+      {
+        "city": "chicago",
+        "permit_id": "900000001",
+        "permit_type": "PERMIT - NEW CONSTRUCTION",
+        "status": "issued",
+        "status_raw": "ACTIVE",
+        "address": "500 N SAMPLE ST",
+        "area": "Ward 42",
+        "application_date": "2025-01-02",
+        "issue_date": "2025-03-03",
+        "days_to_issue": 60,
+        "days_basis": "application start to issue",
+        "description": "NEW 3 STORY BUILDING",
+        "estimated_cost": 800000.0,
+        "fees_paid": 5200.0,
+        "applicant_masked": "G*** F*** B*** INC",
+        "owner_masked": "H*** T***",
+        "source": "Chicago Building Permits (data.cityofchicago.org/ydr8-5enu)"
+      },
+      {
+        "city": "chicago",
+        "permit_id": "900000002",
+        "permit_type": "PERMIT - NEW CONSTRUCTION",
+        "status": "completed",
+        "status_raw": "COMPLETE",
+        "address": "502 N SAMPLE ST",
+        "area": "Ward 42",
+        "application_date": "2025-02-02",
+        "issue_date": "2025-02-12",
+        "days_to_issue": 10,
+        "days_basis": "application start to issue",
+        "source": "Chicago Building Permits (data.cityofchicago.org/ydr8-5enu)"
+      }
+    ]
+  },
+  "approval_times (made-up numbers)": {
+    "overall": {
+      "n": 10,
+      "median_days": 37.5,
+      "p25_days": 15.5,
+      "p75_days": 59.5,
+      "p90_days": 79.5,
+      "mean_days": 43.6,
+      "min_days": 5,
+      "max_days": 120,
+      "share_same_day": 0.0
+    }
+  }
+}
